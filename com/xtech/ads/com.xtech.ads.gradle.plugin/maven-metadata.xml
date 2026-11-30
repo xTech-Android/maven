@@ -3,8 +3,8 @@
   <groupId>com.xtech.ads</groupId>
   <artifactId>com.xtech.ads.gradle.plugin</artifactId>
   <versioning>
-    <latest>1.9.6</latest>
-    <release>1.9.6</release>
+    <latest>2.0.4-next-gen</latest>
+    <release>2.0.4-next-gen</release>
     <versions>
       <version>1.0.6</version>
       <version>1.0.7</version>
@@ -114,7 +114,8 @@
       <version>2.0.2-next-gen</version>
       <version>2.0.3-next-gen</version>
       <version>1.9.6</version>
+      <version>2.0.4-next-gen</version>
     </versions>
-    <lastUpdated>20261127114923</lastUpdated>
+    <lastUpdated>20261130072716</lastUpdated>
   </versioning>
 </metadata>
