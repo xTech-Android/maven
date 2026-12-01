@@ -1,0 +1,201 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.xtech.sdk",
+    "module": "xtechreview",
+    "version": "1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.play",
+          "module": "review",
+          "version": {
+            "requires": "2.0.2"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.1.1"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechreview-1.0.3.aar",
+          "url": "xtechreview-1.0.3.aar",
+          "size": 16870,
+          "sha512": "f61ba612217ac5f1424dab4b7ec20ffe70ea85736a99a035858f483442d968aec679a74a6791b7515040e878bf44df2e0ac171e6178d3eae67c5195414356027",
+          "sha256": "643c0cde8c30ed8a43747c1fb732483def65f4876c357909d225692848fbd20c",
+          "sha1": "eedfbede9ff901edd2feb61a5d397b10a86abb0e",
+          "md5": "3cfe29cc4658c4f6f1eed68f07c61a14"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.jakewharton.timber",
+          "module": "timber",
+          "version": {
+            "requires": "5.0.1"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "com.google.android.play",
+          "module": "review",
+          "version": {
+            "requires": "2.0.2"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.1.1"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechreview-1.0.3.aar",
+          "url": "xtechreview-1.0.3.aar",
+          "size": 16870,
+          "sha512": "f61ba612217ac5f1424dab4b7ec20ffe70ea85736a99a035858f483442d968aec679a74a6791b7515040e878bf44df2e0ac171e6178d3eae67c5195414356027",
+          "sha256": "643c0cde8c30ed8a43747c1fb732483def65f4876c357909d225692848fbd20c",
+          "sha1": "eedfbede9ff901edd2feb61a5d397b10a86abb0e",
+          "md5": "3cfe29cc4658c4f6f1eed68f07c61a14"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "xtechreview-1.0.3-sources.jar",
+          "url": "xtechreview-1.0.3-sources.jar",
+          "size": 2804,
+          "sha512": "02bb0eb048f7d49da30445d123892eed080aef62477de4bc908d0382bf896f8e21a2501f47ebc95dc70d31325f868fb681298da6919e478fa349844b06f7de0f",
+          "sha256": "0b0a6c173c55e5ed125f0d0c76d9e1a86144d521c71a70062e270fe2fdab087f",
+          "sha1": "4573c0fe7328301432b570d2e8cb6c5aba49b5ff",
+          "md5": "985245cc2c16917f5b190a9aad669b16"
+        }
+      ]
+    }
+  ]
+}
