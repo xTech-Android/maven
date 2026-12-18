@@ -1,0 +1,64 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.xtech.sdk",
+    "module": "xtechads-gradle-plugin",
+    "version": "2.0.9-next-gen",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "xtechads-gradle-plugin-2.0.9-next-gen.jar",
+          "url": "xtechads-gradle-plugin-2.0.9-next-gen.jar",
+          "size": 18136,
+          "sha512": "d9b005bfafab1965bf543bdb4c6206b725b0e2c263ffba80dd7d8692a9156d77b9a98d2ab86b098534d68db83041a24527bc01b1de4724785c2d0e2653c42642",
+          "sha256": "a5e4816d0c001821405b2859da438752abd08e4b4b233ba6dae08fa24a5a4739",
+          "sha1": "513daff7e7610ec77d3b5dd1d45eac5f9019eb9f",
+          "md5": "bfd92b9678108a29414bf53cb6486d21"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "xtechads-gradle-plugin-2.0.9-next-gen.jar",
+          "url": "xtechads-gradle-plugin-2.0.9-next-gen.jar",
+          "size": 18136,
+          "sha512": "d9b005bfafab1965bf543bdb4c6206b725b0e2c263ffba80dd7d8692a9156d77b9a98d2ab86b098534d68db83041a24527bc01b1de4724785c2d0e2653c42642",
+          "sha256": "a5e4816d0c001821405b2859da438752abd08e4b4b233ba6dae08fa24a5a4739",
+          "sha1": "513daff7e7610ec77d3b5dd1d45eac5f9019eb9f",
+          "md5": "bfd92b9678108a29414bf53cb6486d21"
+        }
+      ]
+    }
+  ]
+}
