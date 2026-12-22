@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.xtech.sdk",
+    "module": "xtechcrashhandler",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.12.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechcrashhandler-1.0.1.aar",
+          "url": "xtechcrashhandler-1.0.1.aar",
+          "size": 71720,
+          "sha512": "7561e3085ee430f30bc6783dc4d718cd223ddc1eea01d5e86d573c8785964e65d022506018c484c06fcc61554148e887a6dcc48c5d634fedb50ffad18b8aabe6",
+          "sha256": "c529c2ea04c62bc98965c6afeca856dd04eeb8f597881073a8717d7840d16b50",
+          "sha1": "d55efd905bff0d504be0f93f7cebc2d327e02fdb",
+          "md5": "ca310f147406943f41bf1a9aba39a4ed"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.jakewharton.timber",
+          "module": "timber",
+          "version": {
+            "requires": "5.0.1"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.12.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechcrashhandler-1.0.1.aar",
+          "url": "xtechcrashhandler-1.0.1.aar",
+          "size": 71720,
+          "sha512": "7561e3085ee430f30bc6783dc4d718cd223ddc1eea01d5e86d573c8785964e65d022506018c484c06fcc61554148e887a6dcc48c5d634fedb50ffad18b8aabe6",
+          "sha256": "c529c2ea04c62bc98965c6afeca856dd04eeb8f597881073a8717d7840d16b50",
+          "sha1": "d55efd905bff0d504be0f93f7cebc2d327e02fdb",
+          "md5": "ca310f147406943f41bf1a9aba39a4ed"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "xtechcrashhandler-1.0.1-sources.jar",
+          "url": "xtechcrashhandler-1.0.1-sources.jar",
+          "size": 10421,
+          "sha512": "cb89835dc3458ede0473d2c28e5a7364e974eb0471d75d0ce06d18d4f94ad4f88d628babae3d9d6a94f8dbe5f16dbae67b1c3a051f8530c2e83098cd1c2c18fe",
+          "sha256": "05743a9e70fde2715f2bd8710b04d3447c33dc7aa3cf90a43f423bc007f1ba21",
+          "sha1": "f6cfd58f0ca00e1315c0b124051d1343e40d2e6d",
+          "md5": "4ea1ddf10d9041be0d2dc04b06686017"
+        }
+      ]
+    }
+  ]
+}
