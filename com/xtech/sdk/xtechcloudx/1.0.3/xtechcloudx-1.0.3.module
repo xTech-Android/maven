@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.xtech.sdk",
+    "module": "xtechcloudx",
+    "version": "1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechcloudx-1.0.3.aar",
+          "url": "xtechcloudx-1.0.3.aar",
+          "size": 19946,
+          "sha512": "73e39a4829397938052c287770ba06a2a16557efff353b5ce375ebd8f689c5eb58172bbab903891f1f11cedacd4d7e22003cd4f6c659ce3111ca5ea60be99210",
+          "sha256": "d13ae2edd35957d3991c72f499fa79e5cd663167c88ee7dbd9d5ab8f3b63e2c3",
+          "sha1": "efa544e1c62584f7f41902c91bb7a6783401cf1a",
+          "md5": "f7d277ab15114dfa7bc5731a7d84abc0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.cloudx",
+          "module": "sdk",
+          "version": {
+            "requires": "4.15.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "io.cloudx",
+          "module": "mediator-admob-nextgen",
+          "version": {
+            "requires": "1.7.0.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-lite"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "xtechcloudx-1.0.3.aar",
+          "url": "xtechcloudx-1.0.3.aar",
+          "size": 19946,
+          "sha512": "73e39a4829397938052c287770ba06a2a16557efff353b5ce375ebd8f689c5eb58172bbab903891f1f11cedacd4d7e22003cd4f6c659ce3111ca5ea60be99210",
+          "sha256": "d13ae2edd35957d3991c72f499fa79e5cd663167c88ee7dbd9d5ab8f3b63e2c3",
+          "sha1": "efa544e1c62584f7f41902c91bb7a6783401cf1a",
+          "md5": "f7d277ab15114dfa7bc5731a7d84abc0"
+        }
+      ]
+    }
+  ]
+}
