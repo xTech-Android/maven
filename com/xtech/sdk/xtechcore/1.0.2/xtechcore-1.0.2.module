@@ -162,10 +162,10 @@
           "name": "xtechcore-1.0.2-sources.jar",
           "url": "xtechcore-1.0.2-sources.jar",
           "size": 7367,
-          "sha512": "ed0e1e595e995168d34e1f301130f6ab71d5cf9c05cbd56d9c50120b988eb324f269ff0294a17b862de09dca6aa1c1805787ffe35360b07c45caf3373b9121c6",
-          "sha256": "295ac78d43cab7d9a99db4d8382d9a3e939a04d4a2c0cfa2ee38d1d68d52590f",
-          "sha1": "0b3f2ce290733288c7c9a9e6552413d117f4c5d5",
-          "md5": "f831e8ea36f4be62b00802e04a1d51b4"
+          "sha512": "25a08f5b5b56052a1e05e10ed5916515dd14d555d46b1e570ecfc8c867e3c8d7f9bf699a2541e8057b5cbddc41b9b234ce6783581fcfaa5bea09e9479b0daa36",
+          "sha256": "1d52f7d116d971e5d2e0a290ea4005c1656a89daa4da50a7567bdefd434d004e",
+          "sha1": "1769e5c6b9807a3d7dea802b0644d2e02de72118",
+          "md5": "9fd1a37d4b79dd46563acce7e54c6683"
         }
       ]
     }
